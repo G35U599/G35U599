@@ -22,7 +22,7 @@
 
 ## 🚀 About me
 
-- 4+ years of experience in web development.
+- 8+ years of experience in web development.
 - Passionate about technology, continuous learning, and building high-quality digital products.
 - Open to new opportunities and to collaborating on innovative projects.
 
